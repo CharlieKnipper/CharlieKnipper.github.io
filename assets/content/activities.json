@@ -7,7 +7,7 @@
             "link":"https://charlieknipper.itch.io/texture-painter-3d"
         },
         {
-            "title":"Event-based DataVis for Gameplay",
+            "title":"Stygian DataVis",
             "desc":"I created a proof-of-concept visualization technique for videogame gameplay recordings that can be transcribed into a timeseries dataset of events.",
             "link":"https://charlieknipper.github.io/Stygian-DataVis/"
         },
