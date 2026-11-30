@@ -2,6 +2,11 @@
     "activities":
     [
         {
+            "title":"Cats Rats & Wizard Hats",
+            "desc":"I helped develop the multiplayer, retro FPS \"Cats Rats & Wizard Hats\" as part of an internship at A Square Games & Simulation. Based on the given concept \"Unreal Tournament with wizards\", it lives up to the fun chaos of oldschool shooters with the added twist of spell-slinging.",
+            "link":"https://www.asgs.studio/about"
+        },
+        {
             "title":"Texture Painter 3D",
             "desc":"I created a Unity VR application for authoring object textures in a 3D environment, with an emphasis on intuitive controls and interactions.",
             "link":"https://charlieknipper.itch.io/texture-painter-3d"
