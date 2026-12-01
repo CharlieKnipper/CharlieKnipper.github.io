@@ -1,6 +1,8 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<link rel="stylesheet" href="./stylesheets/styles.css">
 	<script src="./scripts/main.js"></script>
 
@@ -22,14 +24,24 @@
 					<p>
 						Currently interested in game design & development, engine & graphics programming, intuitive user interfaces, and small-footprint machine learning.
 					</p>
-					<p>Proper resume <a href="assets/files/Resume.pdf" class="gradText">[here]</a></p>
-					<!-- <div class="quote">
-						"I'm being quoted to introduce something, but I have no idea what it is and certainly don't endorse it." - Randall Munroe
-					</div> -->
 				</div>
 			</div>
 			<hr class="separator" />
 
+			<nav class="nav">
+				<a href="#portfolio" data-page="portfolio">Portfolio</a>
+				<span class="nav-divider">|</span>
+				<a href="#resume" data-page="resume">Resume</a>
+				<span class="nav-divider">|</span>
+				<a href="#about" data-page="about">About</a>
+			</nav>
+
+			<div id="pageContent">
+				<!-- Filled from the matching <template id="page-..."> below -->
+			</div>
+
+			<!-- Page templates: cloned into #pageContent by the nav -->
+			<template id="page-about">
 			<div class="about">
 				<div class="title">About Me</div>
 				<div class="content">
@@ -486,18 +498,15 @@
 					</div>
 				</div>
 			</div>
-			<hr class="separator" />
+			</template>
 
+			<!-- <template id="page-portfolio">
 			<div class="activities">
 				<div class="title">Projects</div>
 				<div class="content">
 					<table id="activityContainer" style="width: 80%;">
 					</table>
 					<div class="blurb" style="width: 20%; margin-left: 3rem;">
-						<!-- <p>Here, I've included a small list of the notable things I've achieved or have been involved in.</p>
-						<p>I feel like any accomplishments list feels strange to behold. So many small, insignificant actions; unpublishable, learning projects; and many "failed" experiences don't make the cut for something so to-the-point and flashy.</p>
-						<p>I suppose it's simply hard to convey all of that raw experience, but all those moments left on the cutting room floor are the building blocks for our real achievements.</p>
-						<p class="gradText">More to come!</p> -->
 						<p>Here are listed some of the more notable activities and projects I've been part of.</p>
 						<p>Please follow the link associated with an item to learn more about it, like: what was done, who was involved, and when it was completed!</p>
 						<p>Otherwise, each project has a small blurb about how I was involved or what I contributed that should help give you an idea of my skill set.</p>
@@ -505,9 +514,34 @@
 					</div>
 				</div>
 			</div>
+			</template> -->
+
+			<template id="page-portfolio">
+			<div class="activities">
+				<div class="content">
+					<!-- One .activity-section per category in activities.json (games, projects, publications) -->
+					<div id="activityContainer" class="activity-sections"></div>
+					<div class="blurb">
+						<p>Here are listed some of the more notable activities and projects I've been part of.</p>
+						<p>Please follow the link associated with an item to learn more about it, like: what was done, who was involved, and when it was completed!</p>
+						<p>Otherwise, each project has a small blurb about how I was involved or what I contributed that should help give you an idea of my skill set.</p>
+						<p class="gradText">More to come!</p>
+					</div>
+				</div>
+			</div>
+			</template>
+
+			<template id="page-resume">
+			<div class="resume">
+				<div class="title">Resume</div>
+				<p>Download a copy <a href="assets/files/Resume.pdf" class="gradText" download>[here]</a></p>
+				<iframe class="resume-viewer" src="assets/files/Resume.pdf" title="Resume"></iframe>
+			</div>
+			</template>
 			
-			<hr style="background: var(--darkColor); height: 1rem; border: none;"/>
-			<p class="gradText" style="text-align: center;">Thanks for taking the time to view my website!</p>
+			<footer class="footer">
+				<p class="gradText">Thanks for taking the time to view my website!</p>
+			</footer>
 
 		</div>
 	</div>

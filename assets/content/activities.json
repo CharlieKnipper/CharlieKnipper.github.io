@@ -1,45 +1,57 @@
 {
     "activities":
     [
-        {
-            "title":"Cats Rats & Wizard Hats",
-            "desc":"I helped develop the multiplayer, retro FPS \"Cats Rats & Wizard Hats\" as part of an internship at A Square Games & Simulation. Based on the given concept \"Unreal Tournament with wizards\", it lives up to the fun chaos of oldschool shooters with the added twist of spell-slinging.",
-            "link":"https://www.asgs.studio/about"
-        },
-        {
-            "title":"Texture Painter 3D",
-            "desc":"I created a Unity VR application for authoring object textures in a 3D environment, with an emphasis on intuitive controls and interactions.",
-            "link":"https://charlieknipper.itch.io/texture-painter-3d"
-        },
-        {
-            "title":"Stygian DataVis",
-            "desc":"I created a proof-of-concept visualization technique for videogame gameplay recordings that can be transcribed into a timeseries dataset of events.",
-            "link":"https://charlieknipper.github.io/Stygian-DataVis/"
-        },
-        {
-            "title":"A Small-Scale Fluid Framework",
-            "desc":"I implemented a compute-shader based 3D fluid simulation using a variant of smoothed particle hydrodynamics (SPH) in Godot.",
-            "link":"https://github.com/CharlieKnipper/SSFF"
-        },
-        {
-            "title":"Drill Diver",
-            "desc":"I helped develop the 2D speedrunning platformer \"Drill Diver\" as part of a team for UCF's AI for Game Programming course in Fall 2025. Drill Diver was awarded the \"Best Game Design\" award.",
-            "link":"https://derpcan.itch.io/drill-diver"
-        },
-        {
-            "title":"\"The Bias is in the Details: An Assessment of Cognitive Bias in LLMs\"",
-            "desc":"I helped develop a custom dataset to measure cognitive bias-like patterns in LLMs. Submitted to TACL in 2025; awaiting final decision.",
-            "link":"https://arxiv.org/abs/2509.22856"
-        },
-        {
-            "title":"\"TAGMI - A Taxonomy for Artificial General Machine Intelligence\"",
-            "desc":"I co-authored a proposed framework for classifying types of artifical intelligence based on foundations of cognitive psychology.",
-            "link":"https://southnlp.github.io/southnlp2024/papers/southnlp2024-poster-28.pdf"
-        },
-        {
-            "title":"MTU Senior Design Project",
-            "desc":"I built a simple profiling pipeline for proprietary software using Bash, C, and C++. Learn more about the project at the link.",
-            "link":"https://www.mtu.edu/enterprise/involved/expo/past-expos/2024/senior-design/#:~:text=Sponsors-,205,-.%20Calculation%20of%20radiation"
-        }
+        {"games":[
+            {
+                "title":"Cats Rats & Wizard Hats",
+                "desc":"I helped develop the multiplayer, retro FPS \"Cats Rats & Wizard Hats\" as part of an internship at A Square Games & Simulation. Based on the given concept \"Unreal Tournament with wizards\", it lives up to the fun chaos of oldschool shooters with the added twist of spell-slinging.",
+                "link":"<to be released>",
+                "images":"assets/images/crwh"
+            },
+            {
+                "title":"Texture Painter 3D",
+                "desc":"I created a Unity VR application for authoring object textures in a 3D environment, with an emphasis on intuitive controls and interactions.",
+                "link":"https://charlieknipper.itch.io/texture-painter-3d",
+                "images":"assets/images/tp3d"
+            },
+            {
+                "title":"Drill Diver",
+                "desc":"I helped develop the 2D speedrunning platformer \"Drill Diver\" as part of a team for UCF's AI for Game Programming course in Fall 2025. Drill Diver was awarded the \"Best Game Design\" award.",
+                "link":"https://derpcan.itch.io/drill-diver",
+                "images":"assets/images/dd"
+            }
+        ]},
+        {"projects":[
+            {
+                "title":"Stygian DataVis",
+                "desc":"I created a proof-of-concept visualization technique for videos with underlying data that can be transcribed into a timeseries dataset of events.",
+                "link":"https://charlieknipper.github.io/Stygian-DataVis/",
+                "images":"assets/images/datavis"
+            },
+            {
+                "title":"A Small-Scale Fluid Framework",
+                "desc":"I implemented a compute-shader based 3D fluid simulation using a variant of smoothed particle hydrodynamics (SPH) in Godot.",
+                "link":"https://github.com/CharlieKnipper/SSFF",
+                "images":"assets/images/ssff"
+            },
+            {
+                "title":"MTU Senior Design Project",
+                "desc":"I built a simple profiling pipeline for proprietary software using Bash, C, and C++. Learn more about the project at the link.",
+                "link":"https://www.mtu.edu/enterprise/involved/expo/past-expos/2024/senior-design/#:~:text=Sponsors-,205,-.%20Calculation%20of%20radiation",
+                "images":""
+            }
+        ]},
+        {"publications":[
+            {
+                "title":"\"The Bias is in the Details: An Assessment of Cognitive Bias in LLMs\"",
+                "desc":"I helped develop a custom dataset to measure cognitive bias-like patterns in LLMs. Accepted to TACL.",
+                "link":"https://arxiv.org/abs/2509.22856"
+            },
+            {
+                "title":"\"TAGMI - A Taxonomy for Artificial General Machine Intelligence\"",
+                "desc":"I co-authored a proposed framework for classifying types of artifical intelligence based on foundations of cognitive psychology.",
+                "link":"https://southnlp.github.io/southnlp2024/papers/southnlp2024-poster-28.pdf"
+            }
+        ]}
     ]
 }
